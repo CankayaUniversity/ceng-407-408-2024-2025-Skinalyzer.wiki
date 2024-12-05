@@ -9,6 +9,7 @@ By leveraging the diverse samples within the ISIC 2019 and HAM10000 datasets, th
 
 ## Documents
 [Literature Review](./Literature-Review)
+[Software Requirement Specification](./Software Requirement Specification(SRS))
 ## Team Members
 
 | Name                                 | Student Number  |
