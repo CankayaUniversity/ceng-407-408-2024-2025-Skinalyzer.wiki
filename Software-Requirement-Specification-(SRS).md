@@ -134,7 +134,7 @@ reliable for clinical and personal use.
 - Incremental Learning and Federated Learning for Heterogeneous Medical
   Image Analysis: [[Incremental learning and federated learning for
   heterogeneous medical image analysis - UBC Library Open
-  Collections]{.underline}](https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0437226)
+  Collections]](https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0437226)
 
 |     |
 |-----|
@@ -885,10 +885,10 @@ user experience:
 
 > 1\. Federated Learning with TensorFlow: TensorFlow Federated (TFF)
 > Documentation,
-> [[https://www.tensorflow.org/federated]{.underline}](https://www.tensorflow.org/federated)
+> [[https://www.tensorflow.org/federated]](https://www.tensorflow.org/federated)
 >
 > 2\. PyTorch Documentation: PyTorch machine learning framework,
 > <https://pytorch.org/docs/stable/index.html>
 >
 > 3\. Kafka-ML: Kafka-ML for Federated Learning,
-> [[https://github.com/EnzoPerri/kafka-ml]{.underline}](https://github.com/EnzoPerri/kafka-ml)
+> [[https://github.com/EnzoPerri/kafka-ml]](https://github.com/EnzoPerri/kafka-ml)
