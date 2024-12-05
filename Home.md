@@ -8,8 +8,9 @@ The project innovatively combines incremental learning and federated learning te
 By leveraging the diverse samples within the ISIC 2019 and HAM10000 datasets, this approach aims to improve the model's ability to accurately classify various skin cancer types, ultimately advancing the application of artificial intelligence in medical diagnostics. The emphasis on security and adaptability aligns with current healthcare data regulations. It fosters greater trust among users and medical professionals, paving the way for more widespread adoption of AI-driven diagnostic tools in clinical settings.
 
 ## Documents
--[Literature Review](./Literature-Review)
--[Software Requirement Specification](./Software-Requirement-Specification-(SRS))
+
+- [Literature Review](./Literature-Review)
+- [Software Requirement Specification](./Software-Requirement-Specification-(SRS))
 ## Team Members
 
 | Name                                 | Student Number  |
