@@ -29,62 +29,62 @@ prioritizes usability, scalability, and secure communication.
 
 ### 1.3 Glossary
 
-AI-Based Skin Cancer Detection System: A system utilizing Artificial
+**AI-Based Skin Cancer Detection System**: A system utilizing Artificial
 Intelligence (AI) to analyze skin lesion images for early detection of skin
 cancer.
 
-Federated Learning (FL): A machine learning approach where data
+**Federated Learning (FL)**: A machine learning approach where data
 remains on client devices, and only model updates (e.g., gradients) are
 shared with a central server to maintain privacy.
 
-Incremental Learning (IL): A technique that allows machine learning
+**Incremental Learning (IL)**: A technique that allows machine learning
 models to learn new data while retaining knowledge from previously
 trained data.
 
-Central Server: A server that aggregates model updates from client
+**Central Server**: A server that aggregates model updates from client
 devices, refines a global model, and redistributes it to clients.
 
-Client Device: A user’s local device (e.g., desktop, mobile) used for
+**Client Device**: A user’s local device (e.g., desktop, mobile) used for
 uploading skin lesion images, processing data, and training models locally.
 
-Global Model: A centralized machine learning model that combines
+**Global Model**: A centralized machine learning model that combines
 updates from multiple clients to improve performance and accuracy.
 
-Kafka-ML: A message broker used to manage real-time communication
+**Kafka-ML**: A message broker used to manage real-time communication
 and data exchange between client devices and the central server.
 
-MLFlow: A tool for tracking and managing machine learning models,
+**MLFlow**: A tool for tracking and managing machine learning models,
 including versioning and performance metrics.
 
-Analysis Result: The outcome of processing and analyzing a skin lesion
+**Analysis Result**: The outcome of processing and analyzing a skin lesion
 image, including the diagnosis and confidence score.
 
-Skin Lesion: A visible abnormality on the skin, which may indicate the
+**Skin Lesion**: A visible abnormality on the skin, which may indicate the
 presence of skin cancer.
 
-Gradient Data: The data generated during the training of a machine
+**Gradient Data**: The data generated during the training of a machine
 learning model, used for updating the global model in federated learning.
 
-Login History: Records of users' login attempts, including timestamps and
+**Login History**: Records of users' login attempts, including timestamps and
 user identifiers.
 
 
-Authentication: The process of verifying a user’s identity using credentials
+**Authentication**: The process of verifying a user’s identity using credentials
 like email and password.
 
-Verification Email: An email sent to users during the registration process
+**Verification Email**: An email sent to users during the registration process
 to confirm their email address.
 
-Base Model: An initial machine learning model distributed to clients for
+**Base Model**: An initial machine learning model distributed to clients for
 local training in a federated learning workflow.
 
-Data Repository: A centralized storage system for user-uploaded images
+**Data Repository**: A centralized storage system for user-uploaded images
 and other data needed for future analysis or training.
 
-Update Log: A log of changes and updates made to the global model,
+**Update Log**: A log of changes and updates made to the global model,
 including contributions from specific client devices.
 
-User Interface (UI): The visual component of the system that allows users
+**User Interface (UI)**: The visual component of the system that allows users
 to interact with features such as image uploads and result viewing.
 
 ### 1.4 Overview of Document
@@ -171,13 +171,13 @@ loss.
 The project integrates key components such as:
 
 
-● User Interface (UI): A responsive and intuitive UI for users to
+● **User Interface (UI)**: A responsive and intuitive UI for users to
 interact with the system.
-● Client Module: Handles local model training and communication
+● **Client Module**: Handles local model training and communication
 with the server.
-● Server Module: Manages global model updates and provides
+● **Server Module**: Manages global model updates and provides
 coordination for the federated learning workflow.
-● Database: Stores user information, image data, analysis results,
+● **Database**: Stores user information, image data, analysis results,
 and model metadata.
 
 This system architecture ensures efficient data flow, secure
@@ -210,13 +210,13 @@ model to the clients.
 
 Key Components:
 
-● Clients: Handle user interactions, local data processing, and model
+● **Clients**: Handle user interactions, local data processing, and model
 training.
-● Server: Coordinates model aggregation, versioning, and
+● **Server**: Coordinates model aggregation, versioning, and
 distribution.
-● Kafka-ML: Manages high-throughput, real-time communication of
+● **Kafka-ML**: Manages high-throughput, real-time communication of
 model updates between clients and the server.
-● MLFlow: Tracks model versions, performance metrics, and
+● **MLFlow**: Tracks model versions, performance metrics, and
 manages the lifecycle of both local and global models.
 
 ### 3.2 Federated Learning Workflow
@@ -226,26 +226,20 @@ ensures data privacy by keeping user data local while still enabling
 collaborative model improvement.
 
 1. Model Initialization:
-    o The server initializes a base model and distributes it to all
+     The server initializes a base model and distributes it to all
        clients using Kafka-ML.
 2. Local Training:
-    o Clients train the model locally on their datasets (skin lesion
-       images).
-    o Incremental Learning ensures that new training data is
-       incorporated without losing knowledge from previous
-       datasets.
+     Clients train the model locally on their datasets (skin lesion images).
+     Incremental Learning ensures that new training data isincorporated without losing knowledge from previousndatasets.
 3. Model Update Communication:
-    o Clients send model updates (gradients) to the server using
-       Kafka-ML.
+     Clients send model updates (gradients) to the server using Kafka-ML.
 
 
 4. Global Model Aggregation:
-    o The server aggregates updates using Federated Averaging or
-       similar techniques.
-    o The aggregated model is stored and versioned in MLFlow.
+     The server aggregates updates using Federated Averaging or similar techniques.
+     The aggregated model is stored and versioned in MLFlow.
 5. Redistribution:
-    o The updated global model is sent back to clients for further
-       training cycles.
+     The updated global model is sent back to clients for further training cycles.
 
 
 ### 3.3 Architectural Diagram
@@ -764,7 +758,7 @@ persistent issues encountered.
 Finally, the updated model is sent back to the clients to ensure
 synchronization and continued learning.
 
-#### 6.5 APPLICATION INTERFACE DESIGN
+#### 6.5 CLIENT INTERFACE DESIGN
 
 Login Section:
 
@@ -818,7 +812,6 @@ the date it was uploaded.
 Profile:
 
 ![Figma](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2024-2025-Skinalyzer/main/images/figma16.png)
- Finally, you can access your profile to update the information you
-provided during registration or log out.
+ Finally, you can access your profile to update the information you provided during registration or log out.
 
 
