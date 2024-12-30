@@ -13,6 +13,7 @@ By leveraging the diverse samples within the ISIC 2019 and HAM10000 datasets, th
 - [Software Requirement Specification](./Software-Requirement-Specification-(SRS))
 - [Project Website](https://emrehansmsk194.github.io/Skinalyzer/)
 - [Software Design Description](./Software-Design-Document)
+- [Project Workplan](./Project-Work-Plan)
 
 ## Team Members
 
