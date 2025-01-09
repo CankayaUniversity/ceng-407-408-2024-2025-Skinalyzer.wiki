@@ -14,7 +14,7 @@ By leveraging the diverse samples within the ISIC 2019 and HAM10000 datasets, th
 - [Project Website](https://emrehansmsk194.github.io/Skinalyzer/)
 - [Software Design Description](./Software-Design-Document)
 - [Project Workplan](./Project-Work-Plan)
-- [Project Report](https://github.com/CankayaUniversity/raw/ceng-407-408-2024-2025-Skinalyzer/main/documents/Project%20Report%201%20-%20Ceng%20407.pdf)
+- [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Skinalyzer/raw/main/documents/Project%20Report%201%20-%20Ceng%20407.pdf)
 
 
 ## Team Members
