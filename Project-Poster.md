@@ -1,0 +1,1 @@
+[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Skinalyzer/blob/main/documents/ProjectPoster.pdf)
