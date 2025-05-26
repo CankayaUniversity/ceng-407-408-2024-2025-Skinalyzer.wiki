@@ -19,6 +19,7 @@ By leveraging the diverse samples within the ISIC 2019 and HAM10000 datasets, th
 - [Project Test Plan](./Project-Test-Plan)
 - [Project Report 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Skinalyzer/blob/main/documents/CENG_408_Project_Report.docx.pdf)
 - [Demo Video](https://www.youtube.com/watch?v=ewEUuieap1w)
+- [Project Presentation(408)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Skinalyzer/blob/main/documents/CENG408%20-%20Project%20Presentation.pptx)
 
 ## Team Members
 
